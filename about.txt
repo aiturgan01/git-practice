@@ -1,3 +1,4 @@
 Aiturgan
 Mount Prospect, IL
 I want to become a Devops engineer
+I love Git
